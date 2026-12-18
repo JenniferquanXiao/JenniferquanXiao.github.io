@@ -2,16 +2,22 @@
 html: |
   <ul class="education">
     <li>
-      <span class="year">(Expected) 2027</span>
-      <span class="details">Ph.D., Electrical and Computer Engineering, <a href="https://tech.cornell.edu">Cornell University</a></span> New York, NY
+      <span class="year">Present</span>
+      <img src="/assets/education/cornell.svg" width="38" height="38" alt="" loading="lazy">
+      <span class="details">Ph.D., Electrical and Computer Engineering, <a href="https://tech.cornell.edu">Cornell University</a></span>
+      <span>New York, NY</span>
     </li>
     <li>
       <span class="year">2023</span>
-      <span class="details">M.S., Computer and Systems Engineering, <a href="https://www.rpi.edu">Rensselaer Polytechnic Institute</a></span> Troy, NY
+      <img src="/assets/education/rpi.png" width="38" height="38" alt="" loading="lazy">
+      <span class="details">M.S., Computer and Systems Engineering, <a href="https://www.rpi.edu">Rensselaer Polytechnic Institute</a></span>
+      <span>Troy, NY</span>
     </li>
     <li>
       <span class="year">2020</span>
-      <span class="details">B.S., Statistics, <a href="https://en.ustc.edu.cn">University of Science and Technology of China</a></span> Hefei, China
+      <img src="/assets/education/ustc.jpg" width="38" height="38" alt="" loading="lazy">
+      <span class="details">B.S., Statistics, <a href="https://en.ustc.edu.cn">University of Science and Technology of China</a></span>
+      <span>Hefei, China</span>
     </li>
   </ul>
 

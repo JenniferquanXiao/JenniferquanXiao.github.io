@@ -73,6 +73,7 @@ papers:
     authors: "Liuyuan Jiang, <strong><u>Quan Xiao</strong></u>, Lisha Chen, and Tianyi Chen"
     venue: "Proc. of Neural Information Processing Systems <strong>(NeurIPS)</strong>"
     preprint: "https://arxiv.org/pdf/2507.20400"
+    code: "https://github.com/Liuyuan999/PBGD_Free"
     category: optimization
     label: "NeurIPS"
     year: "2025"
@@ -182,14 +183,6 @@ papers:
     code: "https://github.com/mominabbass/Sharp-MAML"
     fig: "./assets/pub_figure/sharp-MAML.png"
 
-  - title: "Federated Multi-armed Bandit via Uncoordinated Exploration"
-    authors: "Zirui Yan, <strong><u>Quan Xiao</strong></u>, Tianyi Chen, and Ali Tajer"
-    venue: "Proc. of Intl. Conf. on Acoustics, Speech, and Signal Processing <strong>(ICASSP)</strong>"
-    paper_pdf: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9747833"
-    year: "2022"
-    label: "ICASSP"
-    fig: "./assets/pub_figure/fed_bandit.png"
-
   - title: "A Single-Timescale Method for Stochastic Bilevel Optimization"
     authors: "Tianyi Chen, Yuejiao Sun, <strong><u>Quan Xiao</strong></u>, and Wotao Yin"
     venue: "Proc. of Intl. Conf. on Artificial Intelligence and Statistics <strong>(AISTATS)</strong>"
@@ -199,23 +192,3 @@ papers:
     category: optimization
     label: "AISTATS (Oral)"
     fig: "./assets/pub_figure/stocBiO.png"
-
-  - title: "Genome-wide Association Studies of Brain Imaging Data via Weighted Distance Correlations"
-    authors: "Canhong Wen, Yuhui Yang, <strong><u>Quan Xiao</strong></u>, Meiyan Huang, and Wenliang Pan"
-    venue: "Bioinformatics"
-    paper_pdf: "https://doi.org/10.1093/bioinformatics/btaa612"
-    year: "2020"
-    label: "Bioinformatics"
-    code: "https://github.com/yangyuhui0129/wdcor"
-    fig: "./assets/pub_figure/wdcor.png"
-
-  - title: "Image denoising via K-SVD with primal-dual active set algorithm"
-    authors: "<strong><u>Quan Xiao</strong></u>, Canhong Wen, and Zirui Yan"
-    venue: "Proc. of Winter conference on Applications of Computer Vision <strong>(WACV)</strong>"
-    paper_pdf: "https://openaccess.thecvf.com/content_WACV_2020/papers/Xiao_Image_denoising_via_K-SVD_with_primal-dual_active_set_algorithm_WACV_2020_paper.pdf"
-    year: "2020"
-    label: "WACV"
-    fig: "./assets/pub_figure/KSVD.png"
-
-
-
