@@ -37,7 +37,7 @@ title: Home
         {{ news_item.link_text | default: "(more info)" }}.
       </a>
       {% endif %}
-      {% if news_item.links %}
+      {% if news_item.links and news_item.links_layout != "bullets" %}
       {% comment %} render each link, separating with comma and ending with a period {% endcomment %}
       {% assign link_count = news_item.links | size %}
       {% for link in news_item.links %}
@@ -45,6 +45,13 @@ title: Home
       {% endfor %}
       {% endif %}
     </p>
+    {%- if news_item.links_layout == "bullets" %}
+    <ul class="news-papers">
+      {%- for link in news_item.links %}
+      <li><a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.text | escape }}</a></li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
     {% endfor %}
     </div>
 

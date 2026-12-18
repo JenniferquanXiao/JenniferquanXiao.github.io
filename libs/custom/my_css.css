@@ -104,6 +104,25 @@ h4 {
   margin-bottom: 16px;
 }
 
+#news .tab-pane p:has(+ .news-papers) {
+  margin-bottom: 8px;
+}
+
+.news-papers {
+  margin: 0 0 28px;
+  padding-inline-start: 8rem;
+  list-style: disc outside;
+  text-align: left;
+}
+
+.news-papers li {
+  margin-bottom: 4px;
+}
+
+.news-papers li::marker {
+  color: #000;
+}
+
 #news .label-badge {
   padding: 2px 9px;
   border-radius: 6px;
@@ -119,6 +138,10 @@ h4 {
 @media (max-width: 550px) {
   .news-scroll {
     padding: 18px 16px 4px;
+  }
+
+  .news-papers {
+    padding-inline-start: 1.25em;
   }
 }
 
@@ -507,16 +530,22 @@ h4 {
 }
 
 .bio‑highlight {
-  background: #f0fbff;
-  border-left: 4px solid #B509AC;
-  padding: 0.5rem 1.5rem;
-  margin: 4rem 0 2.5rem;
+  background: linear-gradient(110deg, #f0fbff, #f7f3ff);
+  border-left: 3px solid #B509AC;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 4rem 0 5rem;
 }
 
 .bio‑highlight p {
   color: #B509AC;
   margin: 0;
   text-align: center;
+  text-wrap: balance;
+}
+
+.bio‑highlight strong {
+  font-weight: 600;
 }
 
 .bio‑focus > p {
@@ -684,14 +713,19 @@ h4 {
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .bio‑highlight,
   .frontiers li {
     transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
   }
 
+  .bio‑highlight:hover,
   .frontiers li:hover {
     transform: translateY(-2px);
-    background-color: rgba(181, 9, 172, 0.035);
     box-shadow: 0 6px 18px rgba(181, 9, 172, 0.08);
+  }
+
+  .frontiers li:hover {
+    background-color: rgba(181, 9, 172, 0.035);
   }
 }
 

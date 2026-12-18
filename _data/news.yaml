@@ -1,6 +1,23 @@
 news_items:
 
   - item: >-
+      I’m grateful to receive $5,000 in credits through the <a href="https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/" target="_blank" rel="noopener noreferrer">AWS Cloud Credit for Research</a> program.
+    date: "Dec 2026"
+    selected: y
+
+  - item: >-
+      Two papers have been accepted by ICLR 2027! One on <strong>jointly training an LLM agent and its retriever</strong> for knowledge-intensive agentic search
+      and the other on bilevel optimization for <strong>online self-refining generation</strong> in LLM fine-tuning.
+    date: "Dec 2026"
+    links_layout: bullets
+    links:
+      - url: "https://arxiv.org/pdf/2609.36505"
+        text: "BRIDGE: Bilevel Retrieval-Credit-Aware Agentic Reinforcement Learning"
+      - url: "https://arxiv.org/pdf/2511.21056"
+        text: "Bilevel Data Curation for LLM Fine-tuning: Offline Selection and Online Self-Refining Generation"
+    selected: y
+
+  - item: >-
       I’ll be attending <a href="https://meetings.informs.org/wordpress/annual/" target="_blank" rel="noopener noreferrer">INFORMS 2026</a> in San Francisco, CA.
     date: "Nov 2026"
     selected: y

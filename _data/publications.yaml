@@ -2,21 +2,21 @@ papers:
 
   - title: "BRIDGE: Bilevel Retrieval-Credit-Aware Agentic Reinforcement Learning"
     authors: "<strong><u>Quan Xiao</u></strong>, Mingda Liu, Gaowen Liu, Katsuki Fujisawa, and Tianyi Chen"
-    venue: "arXiv preprint"
-    preprint: "https://arxiv.org/pdf/2609.36505"
+    venue: "Proc. of International Conference on Learning Representations <strong>(ICLR)</strong>"
+    paper_pdf: "https://arxiv.org/pdf/2609.36505"
     blog: "https://jenniferquanxiao.github.io/BRIDGE/"
     category: ai
-    label: "arXiv"
-    year: "2026"
+    label: "ICLR"
+    year: "2027"
     fig: "./assets/pub_figure/BRIDGE.png"
 
   - title: "Bilevel Data Curation for LLM Fine-tuning: Offline Selection and Online Self-Refining Generation"
     authors: "<strong><u>Quan Xiao</strong></u>, Yutong Xuan, Gaowen Liu, Ramana Rao Kompella, and Tianyi Chen"
-    venue: "arxiv preprint"
-    preprint: "https://arxiv.org/pdf/2511.21056"
+    venue: "Proc. of International Conference on Learning Representations <strong>(ICLR)</strong>"
+    paper_pdf: "https://arxiv.org/pdf/2511.21056"
     category: ai
-    label: "arxiv"
-    year: "2026"
+    label: "ICLR"
+    year: "2027"
     fig: "./assets/pub_figure/BDS.png"
 
   - title: "ARMOR: Adaptive Retriever Optimization for Low-Resource Telecom Question Answering"

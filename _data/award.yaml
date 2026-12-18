@@ -1,6 +1,7 @@
 # _data/award.yaml
 html: |
     <ul>
+        <li><a href="https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/">AWS Cloud Credit for Research</a>, 2026–2027</li>
         <li><a href="https://cloud.google.com/edu/researchers">Google Cloud Research Credits Program</a>, 2026–2027</li>
         <li><a href="https://allocations.access-ci.org/">NSF ACCESS Computing Allocation</a> (Co-PI), 2026–2027</li>
         <li><a href="https://lambda.com/research">Lambda Research Grant</a>, 2026</li>

@@ -7,7 +7,7 @@ html: |
         I am a Ph.D. candidate in the <a href="https://www.engineering.cornell.edu/ece/" target="_blank">Department of Electrical and Computer Engineering</a> at <a href="https://www.cornell.edu/" target="_blank">Cornell University</a>, based at the <a href="https://tech.cornell.edu/" target="_blank">Cornell Tech Campus</a> in New York City, and am fortunate to be advised by <a href="https://chentianyi1991.github.io/" target="_blank">Prof.&nbsp;Tianyi Chen</a>.
         Prior to that, I earned my M.S. in Computer and Systems Engineering from <a href="https://ecse.rpi.edu/" target="_blank">Rensselaer Polytechnic Institute</a> in 2023, and my B.S. in Statistics from the University of Science and Technology of China in 2020.
         I am a recipient of the <a href="https://signalprocessingsociety.org/community-involvement/sps-scholarship-program" target="_blank">IEEE Signal Processing Society Scholarship</a> in 2024.
-        I am also grateful to receive support from <a href="https://cloud.google.com/edu/researchers" target="_blank">Google</a> and <a href="https://lambda.com/research" target="_blank">Lambda</a>.
+        I am also grateful to receive support from <a href="https://cloud.google.com/edu/researchers" target="_blank">Google</a>, <a href="https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/" target="_blank" rel="noopener noreferrer">Amazon</a> and <a href="https://lambda.com/research" target="_blank">Lambda</a>.
       </p>
     </div> 
     
@@ -21,18 +21,18 @@ html: |
         <li>
           <strong>Optimization Foundations:</strong> using landscape analysis to design provably efficient methods for nonconvex and constrained bilevel problems, with guarantees ranging from stationary convergence to global optimality under suitable structural conditions.
           <div class="frontier-works" role="group" aria-label="Representative works in optimization foundations">
-            <a href="https://proceedings.mlr.press/v206/xiao23a.html" target="_blank" rel="noopener noreferrer">AiPOD, AISTATS 2023</a>
-            <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/c981fd12b1d5703f19bd8289da9fc996-Abstract.html" target="_blank" rel="noopener noreferrer">GALET, NeurIPS 2023</a>
-            <a href="https://arxiv.org/abs/2408.16087" target="_blank" rel="noopener noreferrer">Global convergence, ICLR 2025</a>
             <a href="https://link.springer.com/article/10.1007/s10107-025-02194-4" target="_blank" rel="noopener noreferrer">PBGD, Mathematical Programming A 2025</a>
+            <a href="https://arxiv.org/abs/2408.16087" target="_blank" rel="noopener noreferrer">Global convergence, ICLR 2025</a>
+            <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/c981fd12b1d5703f19bd8289da9fc996-Abstract.html" target="_blank" rel="noopener noreferrer">GALET, NeurIPS 2023</a>
+            <a href="https://proceedings.mlr.press/v206/xiao23a.html" target="_blank" rel="noopener noreferrer">AiPOD, AISTATS 2023</a>
           </div>
         </li>
         <li>
           <strong>Generative and Agentic AI:</strong> developing methods that use feedback on model performance to coordinate the adaptation of training data, retrieval, reasoning, and generation, and balance the competing objectives.
           <div class="frontier-works" role="group" aria-label="Representative works in generative and agentic AI">
+            <a href="https://arxiv.org/abs/2609.36505" target="_blank" rel="noopener noreferrer">BRIDGE, ICLR 2027</a>
+            <a href="https://arxiv.org/abs/2511.21056" target="_blank" rel="noopener noreferrer">Data curation, ICLR 2027</a>
             <a href="https://arxiv.org/abs/2502.08808" target="_blank" rel="noopener noreferrer">Diffusion model, ICML 2025</a>
-            <a href="https://arxiv.org/abs/2511.21056" target="_blank" rel="noopener noreferrer">Data curation, preprint 2026</a>
-            <a href="https://arxiv.org/abs/2609.36505" target="_blank" rel="noopener noreferrer">BRIDGE, preprint 2026</a>
           </div>
         </li>
         <li>
